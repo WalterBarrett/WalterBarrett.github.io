@@ -3,6 +3,50 @@ body
 	background-color:#010409;
 	color:#fff;
 	text-align:center;
+	--article-forecolor:#00A800;
+	--article-backcolor:#242C34;
+	--article-linkcolor:#74B9FF;
 }
-ul { list-style-type:none; }
-a { color: #74B9FF; }
+a { color: var(--article-linkcolor, #74B9FF); }
+article, footer
+{
+    background-color:var(--article-backcolor, #242C34);
+    background-image:url("texture.png");
+    color:var(--article-forecolor, #00A800);
+	border:1px solid #3D444D;
+	max-width:960px;
+	margin:16px auto;
+}
+h1, header p { margin:0px; }
+
+a.btn { color:var(--article-forecolor, #00A800); }
+.btn
+{
+	border:1px solid transparent;
+	background-color:black;
+	text-decoration:none;
+	display:inline-block;
+	width:42px;
+	height:42px;
+	border-radius:24px;
+}
+.btn:hover
+{
+	color:var(--brand-forecolor, #FFF);
+	border:1px solid var(--brand-forecolor, #6C6C6C);
+	background-color:var(--brand-backcolor, #000);
+}
+
+.btn svg { margin-top:4px; }
+
+.brand-github
+{
+	--brand-forecolor:#FFF;
+	--brand-backcolor:#25292E;
+}
+
+.brand-x
+{
+	--brand-forecolor:#E7E9EA;
+	--brand-backcolor:#000;
+}
